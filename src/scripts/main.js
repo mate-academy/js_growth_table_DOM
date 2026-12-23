@@ -7,7 +7,7 @@ const MIN_LENGTH = 2;
 const MAX_LENGTH = 10;
 
 const rowLength = () => tbody.rows.length;
-const columnLength = () => tbody.firstChild.cells.length;
+const columnLength = () => tbody.firstElementChild.cells.length;
 
 const updateRowLengthButtons = () => {
   appendRow.disabled = rowLength() >= MAX_LENGTH;
